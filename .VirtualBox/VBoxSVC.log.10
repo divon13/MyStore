@@ -1,0 +1,128 @@
+00:00:00.008022 main     VirtualBox COM Server 7.2.4 r170995 win.amd64 (Oct 17 2025 12:31:09) release log
+00:00:00.008030 main     Log opened 2025-11-07T07:18:20.456630300Z
+00:00:00.008031 main     Build Type: release
+00:00:00.008045 main     OS Product: Windows 11
+00:00:00.008231 main     OS Release: 10.0.26200.7019
+00:00:00.008233 main     OS Service Pack: 
+00:00:00.252916 main     DMI Product Name: HP ProBook 430 G3
+00:00:00.293924 main     DMI Product Version:  
+00:00:00.293937 main     Firmware type: UEFI
+00:00:00.294874 main     Secure Boot: Enabled
+00:00:00.294920 main     Host RAM: 16278MB (15.8GB) total, 7974MB (7.7GB) available
+00:00:00.294931 main     Executable: C:\Program Files\Oracle\VirtualBox\VBoxSVC.exe
+00:00:00.294932 main     Process ID: 18444
+00:00:00.294933 main     Package type: WINDOWS_64BITS_GENERIC
+00:00:00.294939 main     Windows Features:
+00:00:00.294940 main       Core Isolation (Memory Integrity): DISABLED
+00:00:00.473746          VirtualBox: object creation starts
+00:00:00.474242          Home directory: 'C:\Users\divan\.VirtualBox'
+00:00:00.474588          Installed Drivers:
+00:00:00.527261          Loading settings file "C:\Users\divan\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:00.536148          usbLibGetDevices: Starting USB device enumeration
+00:00:00.536519          Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&3800784a&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 6
+00:00:00.536974          Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&3800784a&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 8
+00:00:00.542770          usbLibGetDevices: Found 3 USB devices, 0 captured
+00:00:00.542873          USB: Unknown USB device detected (idVendor: 0x04f2, idProduct: 0xb51c)
+00:00:00.543036          USB: Unknown USB device detected (idVendor: 0x8087, idProduct: 0x0a2b)
+00:00:00.638525          HostDnsMonitor: initializing
+00:00:00.664737          HostDnsMonitor: updating information
+00:00:00.664790          HostDnsMonitor: old information
+00:00:00.664792            no server entries
+00:00:00.664794            no domain set
+00:00:00.664794            no search string entries
+00:00:00.664795          HostDnsMonitor: new information
+00:00:00.664796            server 1: 192.168.0.1
+00:00:00.664798            domain: Dlink
+00:00:00.664799            no search string entries
+00:00:00.839766          VD: VDInit finished with VINF_SUCCESS
+00:00:00.843565          Platform architecture set to 'x86'
+00:00:00.868414          Loading settings file "C:\Users\divan\VirtualBox VMs\adachizo\adachizo.vbox" with version "1.19-windows"
+00:00:00.869108          Platform architecture set to 'x86'
+00:00:00.869894          Platform architecture set to 'x86'
+00:00:00.892146          Loading settings file "C:\Users\divan\VirtualBox VMs\adachizo 7\adachizo 7.vbox" with version "1.19-windows"
+00:00:00.892489          Platform architecture set to 'x86'
+00:00:00.900092          VirtualBox: object created
+00:00:03.107794          Saving settings file "C:\Users\divan\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:03.112027          Finished saving settings file "C:\Users\divan\.VirtualBox\VirtualBox.xml"
+00:00:03.112478          Saving settings file "C:\Users\divan\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:03.116616          Finished saving settings file "C:\Users\divan\.VirtualBox\VirtualBox.xml"
+00:00:03.117010          Saving settings file "C:\Users\divan\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:03.120492          Finished saving settings file "C:\Users\divan\.VirtualBox\VirtualBox.xml"
+00:00:03.406931          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:03.609290          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is PoweredOff)}, preserve=false aResultDetail=0
+00:00:10.682381          Saving settings file "C:\Users\divan\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:10.685896          Finished saving settings file "C:\Users\divan\.VirtualBox\VirtualBox.xml"
+00:00:10.704519          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:10.721931          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is PoweredOff)}, preserve=false aResultDetail=0
+00:00:12.732932          Launched VM: 3248832672 pid: 12224 (0x2fc0) frontend: GUI/Qt name: adachizo
+00:00:12.863983          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:12.939338          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is PoweredOff)}, preserve=false aResultDetail=0
+00:00:22.774864          Platform architecture set to 'x86'
+00:00:23.008353          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:23.017001          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is PoweredOff)}, preserve=false aResultDetail=0
+00:00:25.993780          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={83cfdc66-4f20-4569-ad39-8722f7d472b3} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:00:26.832093          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:30.677514          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={83cfdc66-4f20-4569-ad39-8722f7d472b3} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:00:30.698377          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:30.717912          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={The machine is not mutable or saved (state is Starting)}, preserve=false aResultDetail=0
+00:00:30.746267          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={The machine is not mutable or saved (state is Starting)}, preserve=false aResultDetail=0
+00:00:30.758776          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Starting)}, preserve=false aResultDetail=0
+00:00:33.034931          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={7d510820-a678-4730-a862-818dcd3fbed0} aComponent={MediumWrap} aText={Property 'CRYPT/KeyId' does not exist}, preserve=false aResultDetail=0
+00:00:33.036091          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={7d510820-a678-4730-a862-818dcd3fbed0} aComponent={MediumWrap} aText={Property 'CRYPT/KeyId' does not exist}, preserve=false aResultDetail=0
+00:00:33.037473          HostDnsMonitorProxy::GetDomainName: Dlink
+00:00:33.037604          HostDnsMonitorProxy::GetNameServers:
+00:00:33.037633            name server 1: 192.168.0.1
+00:00:33.037748          HostDnsMonitorProxy::GetSearchStrings:
+00:00:33.037766            no search string entries
+00:00:33.114030          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={83cfdc66-4f20-4569-ad39-8722f7d472b3} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:00:33.257374          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:33.571635          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Running)}, preserve=false aResultDetail=0
+00:04:28.013612 USBPROXY usbLibGetDevices: Starting USB device enumeration
+00:04:28.027205 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&3800784a&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 8
+00:04:28.039370 USBPROXY usbLibGetDevices: Found 4 USB devices, 0 captured
+00:04:28.507011 USBPROXY usbLibGetDevices: Starting USB device enumeration
+00:04:28.508766 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&3800784a&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 6
+00:04:28.511961 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&3800784a&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 8
+00:04:28.527934 USBPROXY usbLibGetDevices: Found 4 USB devices, 0 captured
+00:04:55.369503          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:05:28.800898          Added USB filter (ID=1, type=4) for device FFFFFFFF:FFFFFFFF rev FFFFFFFF, c/s/p FFFFFFFF/FFFFFFFF/FFFFFFFF, Manufacturer=`<null>' Product=`<null>' Serial=`<null>'
+00:05:28.803038          Added USB filter (ID=2, type=4) for device FFFFFFFF:FFFFFFFF rev FFFFFFFF, c/s/p FFFFFFFF/FFFFFFFF/FFFFFFFF, Manufacturer=`<null>' Product=`<null>' Serial=`<null>'
+00:05:28.805399          Added USB filter (ID=3, type=4) for device 0951:1666 rev 0110, c/s/p FFFFFFFF/FFFFFFFF/FFFFFFFF, Manufacturer=`Kingston' Product=`DataTraveler 3.0' Serial=`E0D55EA573D8E931F9D0011B'
+00:05:28.826740          Saving settings file "C:\Users\divan\VirtualBox VMs\adachizo\adachizo.vbox" with version "1.19-windows"
+00:05:28.831740          Finished saving settings file "C:\Users\divan\VirtualBox VMs\adachizo\adachizo.vbox"
+00:05:28.909049          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:05:28.936164          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Running)}, preserve=false aResultDetail=0
+00:06:45.879979          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:13:44.007884          Removed USB filter ID=3
+00:13:44.011167          Added USB filter (ID=4, type=4) for device 0951:1666 rev 0110, c/s/p FFFFFFFF/FFFFFFFF/FFFFFFFF, Manufacturer=`Kingston' Product=`DataTraveler 3.0' Serial=`E0D55EA573D8E931F9D0011B'
+00:13:44.014986          Added USB filter (ID=5, type=4) for device 04F2:B51C rev 9885, c/s/p FFFFFFFF/FFFFFFFF/FFFFFFFF, Manufacturer=`<null>' Product=`<null>' Serial=`<null>'
+00:13:44.038030          Saving settings file "C:\Users\divan\VirtualBox VMs\adachizo\adachizo.vbox" with version "1.19-windows"
+00:13:44.042310          Finished saving settings file "C:\Users\divan\VirtualBox VMs\adachizo\adachizo.vbox"
+00:13:44.114600          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:13:44.132770          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Running)}, preserve=false aResultDetail=0
+00:14:14.144700 USBPROXY usbLibGetDevices: Starting USB device enumeration
+00:14:14.149384 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&3800784a&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 8
+00:14:14.149827 USBPROXY usbLibGetDevices: Found 3 USB devices, 0 captured
+00:15:14.996979          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:16:04.468929          Saving settings file "C:\Users\divan\VirtualBox VMs\adachizo\adachizo.vbox" with version "1.19-windows"
+00:16:04.473637          Finished saving settings file "C:\Users\divan\VirtualBox VMs\adachizo\adachizo.vbox"
+00:16:04.563296          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:16:04.580950          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Running)}, preserve=false aResultDetail=0
+00:16:19.834286          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:16:52.891876 USBPROXY usbLibGetDevices: Starting USB device enumeration
+00:16:52.899578 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&3800784a&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 8
+00:16:52.910095 USBPROXY usbLibVuDevicePopulate: Found VBoxUSB on `\\?\usb#vid_80ee&pid_cafe#e0d55ea573d8e931f9d0011b#{00873fdf-cafe-80ee-aa5e-00c04fb1720b}' (rc=0)
+00:16:52.910516 USBPROXY usbLibGetDevices: Found 4 USB devices, 1 captured
+00:16:52.939712 USBPROXY Added USB filter (ID=6, type=1) for device 0951:1666 rev 0110, c/s/p 00/00/00, Manufacturer=`Kingston' Product=`DataTraveler 3.0' Serial=`E0D55EA573D8E931F9D0011B'
+00:16:54.892895 USBPROXY usbLibGetDevices: Starting USB device enumeration
+00:16:54.893122 USBPROXY usbLibDevGetHubPortDevices: No DriverKey on hub USB#ROOT_HUB30#4&3800784a&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 6
+00:16:54.893157 USBPROXY usbLibDevCfgDrGet: IOCTL_USB_GET_DESCRIPTOR_FROM_NODE_CONNECTION #1 failed (dwErr=433) on hub USB#ROOT_HUB30#4&3800784a&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 6
+00:16:54.900430 USBPROXY usbLibDevGetHubPortDevices: No DriverKey on hub USB#ROOT_HUB30#4&3800784a&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 8
+00:16:54.901366 USBPROXY usbLibDevCfgDrGet: IOCTL_USB_GET_DESCRIPTOR_FROM_NODE_CONNECTION #1 failed (dwErr=433) on hub USB#ROOT_HUB30#4&3800784a&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 8
+00:16:54.902602 USBPROXY usbLibDevGetHubPortDevices: No DriverKey on hub USB#ROOT_HUB30#4&3800784a&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 13
+00:16:54.903033 USBPROXY usbLibDevCfgDrGet: IOCTL_USB_GET_DESCRIPTOR_FROM_NODE_CONNECTION #1 failed (dwErr=433) on hub USB#ROOT_HUB30#4&3800784a&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 13
+00:16:55.005407 USBPROXY usbLibVuDevicePopulate: Found VBoxUSB on `\\?\usb#vid_80ee&pid_cafe#5&21111b0c&0&7#{00873fdf-cafe-80ee-aa5e-00c04fb1720b}' (rc=0)
+00:16:55.005815 USBPROXY usbLibVuDevicePopulate: Found VBoxUSB on `\\?\usb#vid_80ee&pid_cafe#e0d55ea573d8e931f9d0011b#{00873fdf-cafe-80ee-aa5e-00c04fb1720b}' (rc=0)
+00:16:55.006036 USBPROXY usbLibGetDevices: Found 4 USB devices, 2 captured
+00:16:55.006087 USBPROXY USB: Unknown USB device detected (idVendor: 0x0000, idProduct: 0x0000)
+00:16:55.006157 USBPROXY Added USB filter (ID=7, type=2) for device 0000:0000 rev 0000, c/s/p 00/00/00, Manufacturer=`<null>' Product=`<null>' Serial=`<null>'
