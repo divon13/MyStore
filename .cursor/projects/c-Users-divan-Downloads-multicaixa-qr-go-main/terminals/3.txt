@@ -1,24 +1,91 @@
 ---
-pid: 14768
+pid: 24248
 cwd: |
   C:\Users\divan\Downloads\multicaixa-qr-go-main
 ---
+
+23:28:41 [vite] page reload src/types/index.ts
+
+23:29:12 [vite] hmr update /src/index.css, /src/pages/Index.tsx
+
+23:29:46 [vite] page reload src/types/index.ts
+
+23:29:46 [vite] hmr update /src/index.css, /src/pages/Index.tsx
+
+23:32:17 [vite] hmr update /src/components/screens/ProfileScreen.tsx, /src/index.css
+
+23:33:04 [vite] hmr update /src/components/screens/ChargeScreen.tsx, /src/index.css
+
+23:33:19 [vite] hmr update /src/pages/Index.tsx, /src/index.css
+
+23:33:48 [vite] hmr update /src/components/EditProfileModal.tsx, /src/index.css
+
+23:33:48 [vite] hmr update /src/components/screens/ProfileScreen.tsx, /src/index.css
+
+23:33:48 [vite] hmr update /src/components/screens/ProfileScreen.tsx, /src/index.css (x2)
+
+23:33:48 [vite] hmr update /src/pages/Index.tsx, /src/index.css
+
+23:33:48 [vite] hmr update /src/components/CardsModal.tsx, /src/index.css
+
+23:33:48 [vite] hmr update /src/components/SettingsModals.tsx, /src/index.css
+
+23:33:48 [vite] hmr update /src/components/screens/ChargeScreen.tsx, /src/index.css
+
+23:39:16 [vite] hmr update /src/components/screens/ProfileScreen.tsx, /src/index.css
+
+23:39:18 [vite] hmr update /src/components/screens/ChargeScreen.tsx, /src/index.css
+
+23:39:24 [vite] hmr update /src/components/screens/HomeScreen.tsx, /src/index.css
+
+23:39:26 [vite] hmr update /src/components/screens/HistoryScreen.tsx, /src/index.css
+
+23:39:33 [vite] hmr update /src/components/screens/ChargeScreen.tsx, /src/index.css
+
+23:39:46 [vite] hmr update /src/components/screens/ProfileScreen.tsx, /src/index.css
+
+23:39:46 [vite] hmr update /src/components/screens/ChargeScreen.tsx, /src/index.css
+
+23:39:46 [vite] hmr update /src/components/screens/HomeScreen.tsx, /src/index.css
+
+23:39:46 [vite] hmr update /src/components/screens/HistoryScreen.tsx, /src/index.css
+
+23:44:17 [vite] hmr update /src/components/CardsModal.tsx, /src/index.css
+
+23:44:22 [vite] hmr update /src/components/EditProfileModal.tsx, /src/index.css
+
+23:44:30 [vite] hmr update /src/components/SettingsModals.tsx, /src/index.css
+
+23:44:32 [vite] hmr update /src/components/SettingsModals.tsx, /src/index.css (x2)
+
+23:44:34 [vite] hmr update /src/components/SettingsModals.tsx, /src/index.css (x3)
+
+23:44:36 [vite] hmr update /src/components/SettingsModals.tsx, /src/index.css (x4)
+
+23:44:48 [vite] hmr update /src/components/CardsModal.tsx, /src/index.css
+
+23:44:48 [vite] hmr update /src/components/EditProfileModal.tsx, /src/index.css
+
+23:44:48 [vite] hmr update /src/components/SettingsModals.tsx, /src/index.css
+
+00:06:12 [vite] hmr update /src/components/screens/HistoryScreen.tsx, /src/index.css
+
+00:06:27 [vite] hmr update /src/pages/Index.tsx, /src/index.css
+
+00:07:00 [vite] hmr update /src/components/screens/ChargeScreen.tsx, /src/index.css
+
+00:07:02 [vite] hmr update /src/components/screens/ChargeScreen.tsx, /src/index.css (x2)
+
+00:07:30 [vite] hmr update /src/components/screens/HistoryScreen.tsx, /src/index.css
+
+00:07:30 [vite] hmr update /src/pages/Index.tsx, /src/index.css
+
+00:07:30 [vite] hmr update /src/components/screens/ChargeScreen.tsx, /src/index.css
+
+ *  Histórico restaurado 
+
 Microsoft Windows [Version 10.0.26200.7462]
 (c) Microsoft Corporation. Todos os direitos reservados.
-
-C:\Users\divan\Downloads\multicaixa-qr-go-main>npm install
-
-added 377 packages, and audited 378 packages in 1m
-
-78 packages are looking for funding
-  run `npm fund` for details
-
-4 vulnerabilities (3 moderate, 1 high)
-
-To address all issues, run:
-  npm audit fix
-
-Run `npm audit` for details.
 
 C:\Users\divan\Downloads\multicaixa-qr-go-main>npm run dev
 
@@ -26,27 +93,18 @@ C:\Users\divan\Downloads\multicaixa-qr-go-main>npm run dev
 > vite
 
 
-  VITE v5.4.19  ready in 766 ms
+  VITE v5.4.19  ready in 7474 ms
 
   ➜  Local:   http://localhost:8080/
   ➜  Network: http://192.168.11.136:8080/
   ➜  press h + enter to show help
 Browserslist: browsers data (caniuse-lite) is 6 months old. Please run:
   npx update-browserslist-db@latest
-  ➜  Local:   http://localhost:8080/
-  ➜  Network: http://192.168.11.136:8080/
-  ➜  press h + enter to show help
-Browserslist: browsers data (caniuse-lite) is 6 months old. Please run:
-  npx update-browserslist-db@latest
-  ➜  Network: http://192.168.11.136:8080/
-  ➜  press h + enter to show help
-Browserslist: browsers data (caniuse-lite) is 6 months old. Please run:
-  npx update-browserslist-db@latest
-  ➜  press h + enter to show help
-Browserslist: browsers data (caniuse-lite) is 6 months old. Please run:
-  npx update-browserslist-db@latest
-Browserslist: browsers data (caniuse-lite) is 6 months old. Please run:
-  npx update-browserslist-db@latest
-  npx update-browserslist-db@latest
-me
-http://localhost:8080/
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+
+ *  Histórico restaurado 
+
+Microsoft Windows [Version 10.0.26200.7462]
+(c) Microsoft Corporation. Todos os direitos reservados.
+
+C:\Users\divan\Downloads\multicaixa-qr-go-main>
