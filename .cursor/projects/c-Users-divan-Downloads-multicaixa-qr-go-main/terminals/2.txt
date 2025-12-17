@@ -1,0 +1,29 @@
+---
+pid: 524
+cwd: |
+  C:\Users\divan\Downloads\multicaixa-qr-go-main
+---
+PS C:\Users\divan\Downloads\multicaixa-qr-go-main> npm install 
+npm : File C:\Program Files\nodejs\npm.ps1 cannot be loaded because running scripts is disabled 
+https:/go.microsoft.com/fwlink/?LinkID=135170.
+At line:1 char:1
++ npm install
++ ~~~
+https:/go.microsoft.com/fwlink/?LinkID=135170.
+At line:1 char:1
++ npm install
++ ~~~
+    + CategoryInfo          : SecurityError: (:) [], PSSecurityException        
+https:/go.microsoft.com/fwlink/?LinkID=135170.
+At line:1 char:1
++ npm install
++ ~~~
+At line:1 char:1
++ npm install
++ ~~~
++ npm install
++ ~~~
++ ~~~
+    + CategoryInfo          : SecurityError: (:) [], PSSecurityException        
+    + FullyQualifiedErrorId : UnauthorizedAccess
+PS C:\Users\divan\Downloads\multicaixa-qr-go-main>

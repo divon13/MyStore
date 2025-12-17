@@ -1,0 +1,52 @@
+---
+pid: 14768
+cwd: |
+  C:\Users\divan\Downloads\multicaixa-qr-go-main
+---
+Microsoft Windows [Version 10.0.26200.7462]
+(c) Microsoft Corporation. Todos os direitos reservados.
+
+C:\Users\divan\Downloads\multicaixa-qr-go-main>npm install
+
+added 377 packages, and audited 378 packages in 1m
+
+78 packages are looking for funding
+  run `npm fund` for details
+
+4 vulnerabilities (3 moderate, 1 high)
+
+To address all issues, run:
+  npm audit fix
+
+Run `npm audit` for details.
+
+C:\Users\divan\Downloads\multicaixa-qr-go-main>npm run dev
+
+> vite_react_shadcn_ts@0.0.0 dev
+> vite
+
+
+  VITE v5.4.19  ready in 766 ms
+
+  ➜  Local:   http://localhost:8080/
+  ➜  Network: http://192.168.11.136:8080/
+  ➜  press h + enter to show help
+Browserslist: browsers data (caniuse-lite) is 6 months old. Please run:
+  npx update-browserslist-db@latest
+  ➜  Local:   http://localhost:8080/
+  ➜  Network: http://192.168.11.136:8080/
+  ➜  press h + enter to show help
+Browserslist: browsers data (caniuse-lite) is 6 months old. Please run:
+  npx update-browserslist-db@latest
+  ➜  Network: http://192.168.11.136:8080/
+  ➜  press h + enter to show help
+Browserslist: browsers data (caniuse-lite) is 6 months old. Please run:
+  npx update-browserslist-db@latest
+  ➜  press h + enter to show help
+Browserslist: browsers data (caniuse-lite) is 6 months old. Please run:
+  npx update-browserslist-db@latest
+Browserslist: browsers data (caniuse-lite) is 6 months old. Please run:
+  npx update-browserslist-db@latest
+  npx update-browserslist-db@latest
+me
+http://localhost:8080/
